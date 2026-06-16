@@ -1,0 +1,11 @@
+# secrets
+.env
+
+# VHS demo
+docs/demo.gif
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
